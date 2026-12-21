@@ -124,10 +124,7 @@ a {
 
 .hero-card-image {
     height: 280px;
-    background: linear-gradient(135deg, rgba(30, 40, 60, 0.7), rgba(0, 0, 0, 0.3)),
-        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.4), transparent 60%),
-        url("https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80")
-        center/cover;
+    background: url("assets/hero-2027.webp") center/cover;
     position: relative;
 }
 
