@@ -46,3 +46,6 @@ dist/
 # assets/*.jpg
 # assets/*.png
 # assets/*.webp
+
+# Astro
+.astro/

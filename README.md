@@ -1,5 +1,29 @@
 # Xzellerate Marketing Consulting Website
 
+Built with [Astro](https://astro.build).
+
+## Working on the site
+
+```
+npm install
+npm run dev      # local preview at http://localhost:4321
+npm run build    # builds the static site into dist/
+```
+
+## Where things live
+
+- `src/pages/index.astro` – home page content
+- `src/pages/affiliate-summit/` – Affiliate Summit section (`/affiliate-summit`)
+- `src/layouts/BaseLayout.astro` – shared page shell (head, header, footer)
+- `src/components/Header.astro`, `Footer.astro` – shared header and footer
+- `src/styles/global.css` – all site styles
+- `public/assets/` – images (served at `/assets/...`)
+
+To add a page, create a new `.astro` file in `src/pages/` that uses `BaseLayout`.
+
+---
+
+
 A modern, professional, single-page marketing consulting website built with HTML, CSS, and JavaScript. Designed for conversion and professional credibility.
 
 ## 🚀 Features
